@@ -68,7 +68,7 @@ Comparing the high aggregate weekly score (**0.85**) against user-level stabilit
 
 ---
 
-## Future Analysis & Actionable Next Steps
+## 🚀 Future Analysis & Actionable Next Steps
 
 * **Data Limitations & Validation:** Validate these behavioral tiers on a larger, longitudinal dataset with demographic context to reduce sample bias (current dataset: 33 users over 31 days; 24 sleep logs).
 * **Retention A/B Testing:** Run a controlled A/B test on Low/Moderate consistency users (97.0% of the base) using tailored notification nudges to measure 60-day retention and CLV lift.
